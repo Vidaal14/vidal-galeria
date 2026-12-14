@@ -98,16 +98,28 @@ a{
 }
 
 /*Signal Iduna Park*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Santiago Bernabéu*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Maracanã*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*San Siro*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Old Trafford*/
 
