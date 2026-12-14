@@ -26,6 +26,7 @@ header{
     flex-direction: column;
     border: solid 2px #bba059;
     border-radius: 25%;
+    overflow: hidden;
 }
 .fotos-cartas{
     height: 200px;
