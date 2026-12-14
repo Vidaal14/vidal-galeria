@@ -26,7 +26,7 @@ header{
 table{
     border: solid 2px red;
     border-radius: 5%;
-    background-color: red;
+    background-color: #6d7737;
     width: 50%;
     justify-content: center;
 }
