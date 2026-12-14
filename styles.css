@@ -33,6 +33,9 @@ table{
  th{
     border: solid 2px red;
 }
+ td{
+    border: solid 2px red;
+}
 /*Página principal*/
 .cartaa{
     height: 270px;
