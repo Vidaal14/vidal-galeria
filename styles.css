@@ -57,8 +57,7 @@ a{
     margin: 10px 0px;
 }
 .cartas-principal{
-    
-    
+    position: relative;
 }
 .camp{
     position: absolute;
