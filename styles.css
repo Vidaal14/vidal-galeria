@@ -21,10 +21,11 @@ header{
 .cartaa{
     height: 270px;
     width: 285px;
-    border: solid 2px #bba059;
+    
 }
 .cartas{
     flex-direction: column;
+    border: solid 2px #bba059;
 }
 .fotos-cartas{
     height: 200px;
