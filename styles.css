@@ -32,17 +32,17 @@ header{
 .linea1{
     display: flex;
     justify-content: center;
-    margin: 20px 0px;
+    margin: 10px 0px;
 }
 .linea2{
     display: flex;
     justify-content: center;
-    margin: 20px 0px;
+    margin: 10px 0px;
 }
 .linea3{
     display: flex;
     justify-content: center;
-    margin: 20px 0px;
+    margin: 10px 0px;
 }
 .cartas-principal :hover{
     height: 300px;
