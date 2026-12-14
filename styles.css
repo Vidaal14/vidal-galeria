@@ -95,7 +95,7 @@ a{
     height: 100vh;
     width: 100%;
 }
-.tabla-contenedor {
+.tabla-contenedor{
     width: 100%;
     overflow-x: auto;
 }
