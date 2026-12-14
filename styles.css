@@ -230,15 +230,13 @@ tbody td {
 h1, h2, h3 {
     margin-top: 0;
 }
-
-h1 {
+h1{
     text-align: center;
     color: white;
     font-size: 34px;
     margin: 35px 15px 10px;
 }
-
-.subtitulo {
+.subtitulo{
     text-align: center;
     color: #b9c3d2;
     margin: 0 15px 30px;
