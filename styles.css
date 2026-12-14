@@ -67,7 +67,7 @@ a{
 }
 .fondo-princ{
     position: relative;
-    width: 100%;
+    width: 100vw;
 }
 .m-principal{
     position: absolute;
