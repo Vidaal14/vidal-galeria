@@ -59,7 +59,7 @@ a{
 .cartas-principal :hover{
     height: 300px;
     width: 315px;
-    position: relative;
+    
 }
 .camp{
     position: absolute;
