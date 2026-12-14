@@ -24,7 +24,7 @@ header{
     height: 50px;
 }
 table{
-    border: 1;
+    border: solid 2px red;
 }
 /*Página principal*/
 .cartaa{
