@@ -23,7 +23,7 @@ header{
     width: 450px;
 }
 .cartas{
-    align-items: center;
+    align: center;
 }
 
 /*Spotify Camp Nou*/
