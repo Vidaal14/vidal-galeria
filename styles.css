@@ -30,7 +30,7 @@ header{
     width: 285px;
 }
 a{
-    color: wh;
+    color: white;
 }
 .cartas{
     flex-direction: column;
