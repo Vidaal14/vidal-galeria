@@ -74,16 +74,28 @@ a{
 }
 
 /*FNB Stadium*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Wembley Stadium*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Estadio Azteca*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Mâs Monumental*/
-
+.campo-full{
+    height: 100vh;
+    width: 100%;
+}
 
 /*Signal Iduna Park*/
 
