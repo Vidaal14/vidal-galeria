@@ -30,7 +30,7 @@ table{
     width: 50%;
     justify-content: center;
 }
- th tr{
+ th{
     border: solid 2px red;
 }
 /*Página principal*/
