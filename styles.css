@@ -33,10 +33,10 @@ header{
     flex-direction: row;
 }
 .linea2{
-    flex-direction: column;
+    flex-direction: row;
 }
 .linea3{
-    flex-direction: column;
+    flex-direction: row;
 }
 
 /*Spotify Camp Nou*/
