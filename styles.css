@@ -3,8 +3,8 @@ body{
     font-family: 'Rajdhani', sans-serif;
     height: 100vh;
     min-height: 100vh;
-    padding: 0%;
-    margin: 0%;
+    padding: 0px;
+    margin: 0px;
     background-color: #080D16;
 }
 ul{
