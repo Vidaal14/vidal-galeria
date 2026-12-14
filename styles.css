@@ -31,10 +31,11 @@ header{
 }
 .linea1{
     display: flex;
-    
+    justify-content: center;
 }
 .linea2{
     display: flex;
+    justify-content: center;
 }
 .linea3{
     display: flex;
