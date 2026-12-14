@@ -4,9 +4,11 @@ body{
     height: 100vh;
     min-height: 100vh;
 }
-nav{
+ul{
     list-style: none;
+    display: flex;
 }
+
 /*Página principal*/
 
 
