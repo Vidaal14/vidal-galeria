@@ -21,13 +21,14 @@ header{
 .cartaa{
     height: 270px;
     width: 285px;
+    justify-content: center;
 }
 .cartas{
     flex-direction: column;
     border: solid 2px #bba059;
     border-radius: 25%;
     width: 75%;
-    justify-content: center;
+    
 }
 .fotos-cartas{
     height: 200px;
