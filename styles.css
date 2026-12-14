@@ -21,7 +21,7 @@ header{
 .cartaa{
     height: 270px;
     width: 285px;
-    justify-content: center;
+    
 }
 .cartas{
     flex-direction: column;
