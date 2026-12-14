@@ -37,7 +37,7 @@ header{
     display: flex;
 }
 .linea3{
-    flex-direction: row;
+    display: flex;
 }
 
 /*Spotify Camp Nou*/
