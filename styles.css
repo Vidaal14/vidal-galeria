@@ -3,6 +3,7 @@ body{
     font-family: 'Rajdhani', sans-serif;
     height: 100vh;
     min-height: 100vh;
+    padding: 0;
 }
 ul{
     list-style: none;
@@ -11,7 +12,7 @@ ul{
 }
 header{
     background-color: #148557;
-    
+
 }
 
 /*Página principal*/
