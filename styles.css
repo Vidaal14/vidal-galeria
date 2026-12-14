@@ -29,6 +29,9 @@ header{
     height: 270px;
     width: 285px;
 }
+a{
+    color: wh;
+}
 .cartas{
     flex-direction: column;
 }
