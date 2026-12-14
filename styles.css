@@ -23,7 +23,7 @@ header{
     width: 450px;
 }
 .cartas{
-    display: flex;
+    flex-direction: column;
 }
 .fotos-cartas{
     height: 200px;
