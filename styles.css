@@ -24,8 +24,6 @@ header{
 }
 .cartas{
     display: flex;
-    align-items: center;
-    
 }
 .fotos-cartas{
     height: 200px;
