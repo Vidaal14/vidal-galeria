@@ -13,11 +13,11 @@ ul{
     gap: 10px;
 }
 ul a{
-    color: white;
+    color: black;
     
 }
 header{
-    background-color: meta;
+    background-color: white;
     margin: 0%;
     height: 50px;
 }
