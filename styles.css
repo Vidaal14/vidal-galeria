@@ -24,7 +24,6 @@ header{
 }
 .cartas{
     flex-direction: column;
-    background-color: #148557;
 }
 .fotos-cartas{
     height: 200px;
