@@ -23,22 +23,7 @@ header{
     margin: 0%;
     height: 50px;
 }
-table{
-    border-radius: 5%;
-    background-color: #6d7737;
-    width: 50%;
-    justify-content: center;
-}
- th{
-    border: solid 1px darkgreen;
-    border-radius: 5%;
-    padding: 20px;
-}
- td{
-    border: solid 1px darkgreen;
-    border-radius: 5%;
-    padding: 20px;
-}
+
 /*Página principal*/
 .cartaa{
     height: 270px;
