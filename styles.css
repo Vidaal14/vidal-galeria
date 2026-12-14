@@ -34,7 +34,7 @@ header{
     
 }
 .linea2{
-    flex-direction: row;
+    display: flex;
 }
 .linea3{
     flex-direction: row;
