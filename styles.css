@@ -36,7 +36,6 @@ a{
 }
 .cartas{
     flex-direction: column;
-     position: absolute;
 }
 .fotos-cartas{
     height: 100px;
