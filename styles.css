@@ -25,9 +25,10 @@ header{
 }
 table{
     border: solid 2px red;
+    border-radius: 20;
 }
 table tr{
-    
+    border: solid 2px red;
 }
 /*Página principal*/
 .cartaa{
