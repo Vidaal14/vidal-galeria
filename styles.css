@@ -31,6 +31,7 @@ header{
 }
 .linea1{
     display: inline;
+    z-index: ;
 }
 .linea2{
     flex-direction: row;
