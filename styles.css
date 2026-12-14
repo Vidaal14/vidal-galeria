@@ -20,7 +20,7 @@ header{
 /*Página principal*/
 .cartaa{
     height: 250px;
-    width: 200px;
+    width: 250px;
 }
 .cartas{
     flex-direction: column;
