@@ -24,6 +24,7 @@ header{
 }
 .cartas{
     align-content: center;
+    justify-content: space-between;
 }
 
 /*Spotify Camp Nou*/
