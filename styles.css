@@ -70,7 +70,7 @@ a{
 }
 .m-principal{
     position: absolute;
-    align-items: start;
+    background-color: blue;
 }
 
 /*Spotify Camp Nou*/
