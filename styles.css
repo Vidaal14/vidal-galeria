@@ -23,7 +23,6 @@ header{
     width: 450px;
 }
 .cartas{
-    display: flex;
     align-items: center;
 }
 
