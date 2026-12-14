@@ -66,6 +66,9 @@ a{
     right: -2px;
 
 }
+.fondo-princ{
+    position: relative;
+}
 
 /*Spotify Camp Nou*/
 .campo-full{
