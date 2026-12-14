@@ -30,7 +30,7 @@ header{
     width: 300px;
 }
 .linea1{
-    display: inline;
+    display: flex;
     
 }
 .linea2{
