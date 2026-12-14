@@ -26,7 +26,9 @@ header{
 table{
     border: solid 2px red;
 }
-table
+table tr{
+    
+}
 /*Página principal*/
 .cartaa{
     height: 270px;
