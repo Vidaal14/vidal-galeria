@@ -68,6 +68,9 @@ a{
 .fondo-princ{
     position: relative;
 }
+.m-principal{
+    position: absolute;
+}
 
 /*Spotify Camp Nou*/
 .campo-full{
